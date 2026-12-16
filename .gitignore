@@ -1,0 +1,35 @@
+# ---- Secrets / credentials (NEVER commit) ----
+*.pem
+id_rsa*
+*.key
+
+# ---- Heavy data artifacts (regenerate or download, see README) ----
+data/
+data_preprocessed/
+modelliAddestrati/
+tmp/
+*.hkl
+*.pcap
+*.pcapng
+*.pcapng.data
+# look-up tables, models, and raw result/adversarial dumps (regenerate, not committed)
+*.csv
+*.json
+*.xlsx
+*.h5
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# ---- Editor / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*
